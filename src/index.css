@@ -1,0 +1,91 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+  background-color: black;
+  height: 100%;
+  width: 100%;
+  /* color: white; */
+}
+.parent{
+  display: flex;
+  gap: 30px;
+  min-height: 100vh;
+  width: 100%;
+  padding: 30px;
+  flex-wrap: wrap;
+}
+.card{
+  
+
+  padding: 30px;
+  height: 400px;
+  width: 300px;
+  background-color: white;
+  border-radius: 30px;
+}
+.card .top{
+  display: flex;
+  justify-content: space-between;
+}
+.card .top img{
+  border: 1px solid black;
+  padding: 4px;
+  border-radius: 50%;
+  height: 40px;
+}
+.card .top .bt{
+  display: flex;
+  border: 0.1px solid black;
+  /* padding-bottom: 10px; */
+  text-align: center;
+  align-items: center;
+  padding: 3px 12px;
+  border-radius: 15px;
+  /* gap: 20px; */
+}
+.card .top .bt button{
+  border: none;
+  background-color: transparent;
+
+}
+
+
+.card .center{
+  margin-top: 45px;
+}
+.card .center h3 span{
+  color: rgb(83, 70, 70);
+  font-size: 11px;
+}
+.card .center .btn{
+  margin-top: 10px;
+  display: flex;
+  gap: 20px;
+}
+.card .center .btn button{
+  /* border: none; */
+  background-color: rgb(160, 160, 148);
+  padding: 5px 10px;
+  border-radius: 10px;
+  border: none;
+
+}
+
+.card .bottom{
+  margin-top: 120px;
+  display: flex;
+  justify-content: space-between;
+}
+.card .bottom span{
+  color: rgb(66, 79, 91);
+}
+.card .bottom button{
+  border: none;
+  padding: 10px 20px;
+  background-color: black;
+  border-radius: 10px;
+  color: white;
+}
